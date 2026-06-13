@@ -1210,5 +1210,15 @@
         "burned": "Burned",
         "remaining": "Remaining",
         "steps": "Steps"
+    },
+    "dockwatch": {
+        "stopped": "Stopped",
+        "updated": "Updated",
+        "outdated": "Outdated",
+        "unchecked": "Unchecked",
+        "critical": "Critical",
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
     }
 }
