@@ -31,6 +31,13 @@ export default function Component({ service }) {
     );
   }
 
+  const MAX_ALLOWED_FIELDS = 4;
+  if (widget.fields?.length == 0 || !widget.fields) {
+    widget.fields = ["running", "stopped", "healthy", "unhealthy"];
+  } else if (widget.fields?.length > MAX_ALLOWED_FIELDS) {
+    widget.fields = widget.fields.slice(0, MAX_ALLOWED_FIELDS);
+  }
+
   return (
     <Container service={service}>
       <Block label="docker.running" field="dockwatch.running" value={t("common.number", { value: data.response.status.running })} />
